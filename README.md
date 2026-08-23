@@ -1,2 +1,3 @@
-# decision-tree-cart-classifier
-Classification and Regression Trees (CART) with Gini impurity splitting.
+# Decision Tree CART Classifier
+
+Decision tree construction from first principles.
